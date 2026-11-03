@@ -1,6 +1,44 @@
-# Food And Restaurant Simulator Project Wiki
-## Design (jump to sections)
-[User Stories & Acceptance](./Design#user-stories--acceptance)
-[Architecture & Components](./Design#architecture--components)
-[Data & Content](./Design#data--content)
-[Risks & Constraints](./Design#risks--constraints)
+# Food and Restaurant Simulator Project Wiki
+
+## Welcome
+
+Welcome to the project wiki for our Food and Restaurant Simulator, developed by Team T.H.E. Team.
+
+Our project is designed to help York University Markham students discover affordable food options near campus through an interactive food-finding experience. Users can select their food preferences and budget to receive a restaurant recommendation that matches their choices.
+
+## Project Overview
+
+The application will allow users to:
+- Explore different food categories.
+- Select a preferred budget.
+- Choose their dining style.
+- Receive a restaurant recommendation based on their preferences.
+- View restaurant information, including food options, prices, and location.
+
+## Design Documentation
+
+The following sections contain our project design documentation:
+
+### [[User Stories & Acceptance](https://chatgpt.com/c/Design#user-stories--acceptance)](./Design#user-stories--acceptance)
+Describes the intended users, their needs, user stories, and acceptance criteria.
+
+### [[Architecture & Components](https://chatgpt.com/c/Design#architecture--components)](./Design#architecture--components)
+Explains the planned structure of the application and the responsibilities of its main components.
+
+### [[Data & Content](https://chatgpt.com/c/Design#data--content)](./Design#data--content)
+Outlines the restaurant information, food categories, and other content that will be included in the application.
+
+### [[Risks & Constraints](https://chatgpt.com/c/Design#risks--constraints)](./Design#risks--constraints)
+Identifies potential project challenges, limitations, and strategies for addressing them.
+
+## UI/UX Design
+
+Our user interface and user experience designs will be created using Figma.
+
+**Figma Design:** [Insert your Figma view-only link here]
+
+The Figma prototype will demonstrate the main user flow, from selecting food preferences to receiving a restaurant recommendation.
+
+## Team Collaboration
+
+Team members will collaboratively develop and maintain this project documentation using GitHub. Updates to the wiki will be tracked through GitHub's revision history.
