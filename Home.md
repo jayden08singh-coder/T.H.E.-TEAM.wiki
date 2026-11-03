@@ -42,3 +42,19 @@ The Figma prototype will demonstrate the main user flow, from selecting food pre
 ## Team Collaboration
 
 Team members will collaboratively develop and maintain this project documentation using GitHub. Updates to the wiki will be tracked through GitHub's revision history.
+
+## Project Documentation
+
+- [Project Design](./Design)
+- [Figma Design](./Figma-Design)
+- [UI & Interaction Design](./UI-&-Interaction-Design)
+- [Architecture & Data](./Architecture-&-Data)
+- [Testing & Accessibility](./Testing-&-Accessibility)
+- [Risks & Schedule](./Risks-&-Schedule)
+- [GitHub Workflow](./GitHub-Workflow)
+
+## Figma Prototype
+
+[View the T.H.E. Team Figma Design](https://www.figma.com/design/2AJR5XYs7nTrWYUdvoTBom/T.H.E.-Team?node-id=15-25)
+
+[View the Interactive Prototype](https://www.figma.com/proto/2AJR5XYs7nTrWYUdvoTBom/T.H.E.-Team?node-id=0-1&p=f)
