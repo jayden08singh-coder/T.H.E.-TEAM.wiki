@@ -1,0 +1,88 @@
+# Testing and Accessibility
+
+## 9.1 Usability Testing Plan
+
+The team will conduct usability checks with at least three participants.
+
+**Testing Tasks:**
+
+1. Open the website and begin the food discovery experience.
+2. Select a food category.
+3. Choose a budget and dining preference.
+4. Find a restaurant recommendation.
+5. Locate the restaurant's address and walking time.
+6. Use the Get Directions option.
+7. Try finding another restaurant.
+
+**Success Criteria:**
+
+- Participants can understand how to begin using the website.
+- Participants can select their food preferences without assistance.
+- Participants can successfully reach a restaurant result.
+- Participants can locate the restaurant's address and walking time.
+- Participants can use the navigation options successfully.
+
+The team will record feedback and identify any confusing or difficult parts of the experience.
+
+## 9.2 Functional Testing
+
+The team will test the main application features and different possible user actions.
+
+| Test ID | Feature | Test | Expected Result |
+|---|---|---|---|
+| FT-01 | Welcome screen | Select Find Food | Preference selection screen opens |
+| FT-02 | Food selection | Select a food category | Selected category is highlighted |
+| FT-03 | Budget selection | Select a budget | Selected budget is highlighted |
+| FT-04 | Restaurant matching | Select Find My Meal | A matching restaurant result is displayed |
+| FT-05 | Alternative restaurant | Select Try Another Spot | A different matching restaurant is displayed when available |
+| FT-06 | Directions | Select Get Directions | A map application opens with the restaurant destination |
+| FT-07 | No-match handling | Select preferences with no matching restaurant | A helpful message and option to change preferences are displayed |
+| FT-08 | Keyboard navigation | Navigate using the keyboard | Interactive elements can be reached and operated |
+
+## 10. Accessibility and Inclusion
+
+The website will consider different user needs and devices.
+
+**Keyboard Navigation:**
+
+- Users should be able to navigate interactive elements using a keyboard.
+- Focus indicators should be visible when moving between buttons and cards.
+
+**Text and Readability:**
+
+- Text should be easy to read.
+- Colours should provide sufficient contrast.
+- Important information should not rely on colour alone.
+
+**Labels and Instructions:**
+
+- Buttons should have clear labels.
+- Food cards should include text labels.
+- Instructions should use simple and understandable language.
+
+**Images and Alternative Text:**
+
+- Meaningful images should include alternative text.
+- Decorative images should not interfere with screen readers.
+
+**Error Recovery:**
+
+- Users should be able to return to the preference screen.
+- If no matching restaurant is available, the website should explain the situation and allow users to try again.
+
+**Device Accessibility:**
+
+- The website should be usable on phones, tablets, and laptops.
+- Interactive elements should be easy to select using touch or a mouse.
+
+## 10.1 Testing Results
+
+Complete this section after usability testing has taken place.
+
+**Number of participants:** To be completed.
+
+**Main feedback:** To be completed.
+
+**Issues identified:** To be completed.
+
+**Changes made based on feedback:** To be completed.
