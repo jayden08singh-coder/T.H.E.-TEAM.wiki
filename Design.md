@@ -2,128 +2,138 @@
 
 ## 1. Project Overview
 
-### 1.1 Problem Statement
+### Problem
 
-Students at York University Markham Campus don't always know where nearby food spots are and can spend too much time searching for places to eat between classes. Our website helps solve this problem by showing students nearby food options and where they are located. It provides an interactive way to explore food choices and find options that match their preferences.
+York University Markham students may have difficulty finding affordable food options near campus. Students may not know what restaurants are nearby, how much they cost, or how long it takes to walk to them.
 
-### 1.2 Users & Context
+### Proposed Solution
 
-**Primary users:**
-- York University Markham students, especially first-year students who are new to campus.
-- Prospective students and visitors who want to become familiar with the surrounding area.
+Our project is a simple, interactive food discovery website designed to help York University Markham students find nearby restaurants based on their preferences.
 
-**User needs:**
-- Easily find nearby food locations.
-- Learn about the area surrounding campus.
-- Access restaurant and location information quickly.
+Users can select the type of food they want, choose a budget, and select their preferred dining experience. The website will then recommend a suitable restaurant and display useful information.
 
-**Context and constraints:**
-- The website will be accessible on phones, laptops, and tablets.
-- The website will be designed to accommodate different accessibility needs.
-- Information should be quick to find because students often use the website during breaks between classes.
+### Target Users
 
-### 1.3 Value Proposition
+- York University Markham students, especially first-year students.
+- Students who are unfamiliar with the surrounding area.
+- Visitors looking for nearby food options.
 
-Finding food near York University Markham Campus can be difficult for students who are unfamiliar with the area or looking for convenient food options between classes. Our website makes it easier to find information about nearby food spots by providing it in one place. Unlike general map or review apps, our website is designed for students and includes an interactive experience that makes discovering food options more engaging. This helps students save time, find new places to eat, and make choices based on their needs and preferences.
+### Project Goals
 
-### 1.4 Goals and Non-Goals
+- Help students discover nearby restaurants.
+- Make it easier to find food within a preferred budget.
+- Display useful restaurant information, including location and walking time.
+- Provide a simple and easy-to-use experience.
 
-**Goals (in scope):**
-- Create a clear map or location display showing nearby food options.
-- Include walking distance or walking time so users can judge whether a restaurant fits their schedule.
-- Allow users to filter food options using preferences and budget.
-- Test the application using different food preferences and budgets.
-- Collect basic user feedback to evaluate whether the website is helpful.
+### Project Scope
 
-**Non-Goals (out of scope):**
-- In-app ordering, delivery, or payment processing.
-- Live table booking or real-time seating availability.
-- User accounts or collection of personal information.
-- A complex restaurant database or live restaurant data integration.
+Our project will focus on restaurant discovery and recommendations.
 
-## 2. Requirements
+The website will not include:
+- Online food ordering or delivery.
+- Online payments.
+- Restaurant reservations.
+- User accounts or saved profiles.
 
-### 2.1 User Stories (MoSCoW Priorities)
+---
 
-| ID | As a... | I want... | So that... | Priority |
-|---|---|---|---|---|
-| US-01 | Hungry student on a short class break | To tap illustrated food cards to select my craving and budget | I can pick what I feel like eating without reading dense menus | Must Have |
-| US-02 | User deciding where to eat | To see the walking time and a Get Directions link on the result card | I know how far the restaurant is and can decide if I have time to walk there | Must Have |
-| US-03 | Indecisive student | To tap a Try Another Restaurant button on the result screen | I can find another option without re-entering my preferences | Must Have |
-| US-04 | Student using mobile data | To experience a lightweight matching animation that reveals results in under two seconds | The discovery experience feels engaging without using excessive battery or data | Should Have |
-| US-05 | Student with accessibility needs or using a laptop | To navigate cards and buttons using keyboard focus and clear, high-contrast text | I can use the website comfortably on different devices | Should Have |
-| US-06 | Budget-conscious student | To filter for student discounts or deals around Markham Campus | I can save money on everyday meals between lectures | Could Have |
+## 2. User Stories
 
-### 2.2 Acceptance Criteria (Given / When / Then)
+### US-01: Select Food Preference
 
-**US-01: Craving and Budget Selection**
+As a student, I want to select the type of food I am interested in so that I can find restaurants that match my craving.
 
-Scenario 1.1: Selecting food preferences
+**Priority:** Must Have
 
-- Given a student is on the Choose Your Craving screen,
-- When they select a food category and budget,
-- Then the selected options should be visibly highlighted and the Find My Meal button should become available.
+### US-02: Select a Budget
 
-**US-02: Walking Time and Directions**
+As a student, I want to choose my preferred budget so that I can find food options within my price range.
 
-Scenario 2.1: Opening walking directions
+**Priority:** Must Have
 
-- Given a student is viewing a restaurant result card showing the restaurant name and walking time,
-- When they select the Get Directions button,
-- Then the website should open Google Maps or Apple Maps with directions from the York University Markham Campus.
+### US-03: Select Dining Preference
 
-**US-03: Try Another Restaurant**
+As a student, I want to select whether I prefer quick and casual food, a sit-down meal, or takeout so that the recommendation suits my needs.
 
-Scenario 3.1: Finding an alternative restaurant
+**Priority:** Must Have
 
-- Given a student is viewing a recommended restaurant,
-- When they select Try Another Restaurant,
-- Then the website should display a different nearby option that matches their original preferences, if another match is available.
+### US-04: View a Restaurant Recommendation
 
-**US-04: Matching Animation**
+As a student, I want to receive a restaurant recommendation based on my selections so that I can discover nearby places to eat.
 
-Scenario 4.1: Displaying the search animation
+**Priority:** Must Have
 
-- Given a student has selected their food preferences,
-- When they select Find My Meal,
-- Then a short matching animation should appear before the restaurant result is displayed.
+### US-05: View Restaurant Information
 
-**US-05: Keyboard Accessibility**
+As a student, I want to see information about the recommended restaurant, including its name, location, food options, and approximate walking time, so that I can decide whether to visit.
 
-Scenario 5.1: Navigating using a keyboard
+**Priority:** Must Have
 
-- Given a student is using the website on a laptop,
-- When they navigate through the website using the keyboard,
-- Then interactive cards and buttons should be reachable and show a visible focus indicator.
+### US-06: Try Another Recommendation
 
-**US-06: Student Deals**
+As a student, I want to try another recommendation so that I can explore different food options.
 
-Scenario 6.1: Viewing student deals
+**Priority:** Should Have
 
-- Given a student is browsing food options,
-- When they select the student deals or discounts filter,
-- Then the website should display available options marked as student deals, if any are included in the dataset.
+---
 
-### 2.3 Assumptions and Constraints
+## 3. Acceptance Criteria
 
-**Technical constraints:**
-- The application will run entirely in a web browser using a static local dataset rather than a backend database.
-- Walking times will be calculated from a fixed starting point at York University Markham Campus rather than using live GPS permissions.
-- Directions will open through Google Maps or Apple Maps.
+### US-01: Select Food Preference
+- The website displays different food categories.
+- Users can select a food category.
+- The selected category is visually distinguishable.
 
-**Time and scope constraints:**
-- Development will focus on the four core screens: Welcome, Craving, Loading, and Result.
-- The initial version will include approximately 15–25 manually researched food locations within walking distance of campus.
+### US-02: Select a Budget
+- The website displays available budget options.
+- Users can select a budget.
+- The selected budget is used when generating a recommendation.
 
-**Skills and development limits:**
-- The project will use standard web technologies rather than complex mobile app or game engine frameworks.
-- Visual transitions and animations will use simple CSS animations.
+### US-03: Select Dining Preference
+- Users can choose between quick and casual, sit-down meal, and takeout.
+- The selected preference is used when generating a recommendation.
 
-**Data accuracy:**
-- Menu items, photos, prices, and walking times will be approximate information rather than live restaurant feeds.
-- Graphics, food icons, and photos will use royalty-free or open-source resources where possible.
+### US-04: View a Restaurant Recommendation
+- After making their selections, users can view a restaurant recommendation.
+- The recommendation should match the selected preferences as closely as possible.
 
-**Privacy and security:**
-- The website will be anonymous and will not collect personal information.
-- Users will not need to create accounts or provide emails or phone numbers.
-- The website will not process payments or orders.
+### US-05: View Restaurant Information
+- The result displays the restaurant name and location.
+- The result displays relevant food information and approximate walking time.
+- Users can access directions to the restaurant.
+
+### US-06: Try Another Recommendation
+- Users can request another recommendation.
+- Users can return to the selection process and change their preferences.
+
+---
+
+## 4. Assumptions and Constraints
+
+### Assumptions
+
+- The website will initially focus on restaurants near York University Markham.
+- Restaurant information will be stored in a small, predefined dataset.
+- Restaurant recommendations will be based on the user's selected preferences.
+- Walking times and restaurant information will be approximate.
+- Directions can open an external map application.
+
+### Constraints
+
+- The project will be developed within the course timeline.
+- The website will use a simple design and straightforward interactions.
+- The project will not require user accounts or a complex backend.
+- Restaurant information may need to be entered and updated manually.
+- The website will prioritize its core recommendation features over additional functionality.
+
+---
+
+## 5. Project Success
+
+The project will be considered successful when users can:
+
+1. Open the website and navigate through the selection process.
+2. Select their food preference, budget, and dining preference.
+3. Receive a suitable nearby restaurant recommendation.
+4. View useful information about the recommended restaurant.
+5. Try another recommendation or access directions.
