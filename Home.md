@@ -35,7 +35,7 @@ Identifies potential project challenges, limitations, and strategies for address
 
 Our user interface and user experience designs will be created using Figma.
 
-**Figma Design:** [Insert your Figma view-only link here]
+**Figma Design:** [Insert your Figma view-only link here]](https://www.figma.com/proto/2AJR5XYs7nTrWYUdvoTBom/T.H.E.-Team?node-id=0-1&p=f&t=rZUtGiXFCRkhL8M1-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=15%3A115&fuid=1684253188994025227)
 
 The Figma prototype will demonstrate the main user flow, from selecting food preferences to receiving a restaurant recommendation.
 
