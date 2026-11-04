@@ -55,11 +55,9 @@ The main user flow is:
 
 ## 3.5 Design Screenshots
 
-Add 2–3 exported screenshots for each key screen:
-
-- Welcome screen
-- Craving and Preference Selection screen
-- Food Simulation / Mini Game screen
-- Restaurant Result screen
-
 Screenshots should be exported from Figma and added to this Wiki page or included in the final submitted design document.
+<img width="1045" height="605" alt="image" src="https://github.com/user-attachments/assets/339df699-966a-4026-a57a-cc76d5fa45e6" />
+
+<img width="1045" height="605" alt="image" src="https://github.com/user-attachments/assets/22905090-bd2e-49b9-af91-120f0bb655ec" />
+
+<img width="1045" height="605" alt="image" src="https://github.com/user-attachments/assets/1086c793-8a95-498a-a793-4d912f8b91af" />
