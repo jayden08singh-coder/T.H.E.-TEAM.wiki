@@ -58,9 +58,6 @@
 
 ---
 
-## Optional Self-Evaluation
-
----
 
 ## Submission Block
 
