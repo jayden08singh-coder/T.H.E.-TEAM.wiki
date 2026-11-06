@@ -3,7 +3,7 @@
 ## Cover Info
 
 - **Team name:** T.H.E. Team
-- **Project title:** York University Markham Food Discovery Website
+- **Project title:** Campus Bites Food Discovery Simulation Game
 - **Members:** Jayden, Artemis, Celine, Jun
 - **Update #:** [7]
 - **Date:** 2026-11-03
