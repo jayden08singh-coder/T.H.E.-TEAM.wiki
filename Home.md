@@ -25,7 +25,7 @@ Describes the intended users, their needs, user stories, and acceptance criteria
 ### [[Architecture & Components](https://github.com/jayden08singh-coder/T.H.E.-TEAM/wiki/Architecture-&-Data)](./Design#architecture--components)
 Explains the planned structure of the application and the responsibilities of its main components.
 
-### [[Data & Content](https://chatgpt.com/c/Design#data--content)](./Design#data--content)
+### [[Data & Content](https://github.com/jayden08singh-coder/T.H.E.-TEAM/wiki/Architecture-&-Data#74-content-and-data-model)](./Design#data--content)
 Outlines the restaurant information, food categories, and other content that will be included in the application.
 
 ### [[Risks & Constraints](https://github.com/jayden08singh-coder/T.H.E.-TEAM/wiki/Risks-&-Schedule)](./Design#risks--constraints)
