@@ -82,3 +82,18 @@ The `data.js` file is reserved for supporting data as the project develops.
 - Walking times will be based on a fixed starting location at York University Markham Campus.
 - No live GPS tracking or backend database is required.
 - The website will use standard web technologies and lightweight animations.
+
+## 7.6 Initial Website File Structure
+
+The website is organized into separate folders for structure, styling, JavaScript functionality, and visual assets.
+
+| File or Folder | Purpose |
+|---|---|
+| `website/index.html` | Main HTML structure of the website |
+| `website/css/style.css` | Website styling and layout |
+| `website/js/main.js` | Main JavaScript functionality |
+| `website/js/data.js` | Reserved for supporting website data |
+| `website/assets/images/` | Location for website images |
+| `website/assets/icons/` | Location for icons |
+
+This structure keeps the website organized and makes it easier to develop and maintain.
