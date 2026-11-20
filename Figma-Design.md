@@ -14,14 +14,16 @@ https://www.figma.com/proto/2AJR5XYs7nTrWYUdvoTBom/T.H.E.-Team?node-id=0-1&p=f
 
 https://www.figma.com/design/2AJR5XYs7nTrWYUdvoTBom/T.H.E.-Team?node-id=15-25
 
+
 ## 3.2 Screen Inventory
 
 | Screen ID | Screen Name | Purpose | Status |
 |---|---|---|---|
-| SCR-01 | Main Screen / Welcome | Introduces the experience and allows users to begin | Complete in Figma |
-| SCR-02 | Craving and Preference Selection | Allows students to choose food categories, budget, and dining preferences | Complete in Figma |
-| SCR-03 | Food Simulation / Mini Game Challenge | Provides an interactive food-related challenge as part of the experience | Complete in Figma |
-| SCR-04 | Restaurant Result / Discovery Card | Displays restaurant information, walking time, address, price range, and directions | Complete in Figma |
+| SCR-01 | Welcome Page | Introduces Campus Bites and allows users to begin finding food | Initial website created |
+| SCR-02 | Food Category Selection | Presents different food categories for users to explore | Initial website created |
+| SCR-03 | Budget Selection | Presents budget options to help narrow food choices | Initial website created |
+| SCR-04 | Dining Preference Selection | Allows users to choose their preferred dining experience | Initial website created |
+| SCR-05 | Restaurant Recommendation | Displays a restaurant matching the user's preferences | Planned for Milestone 3 |
 
 ## 3.3 User Flow
 
