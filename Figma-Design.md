@@ -27,15 +27,21 @@ https://www.figma.com/design/2AJR5XYs7nTrWYUdvoTBom/T.H.E.-Team?node-id=15-25
 
 ## 3.3 User Flow
 
-The main user flow is:
+The planned user flow is:
 
-1. The user opens the Welcome screen.
+1. The user opens the Welcome Page.
 2. The user selects Find Food.
-3. The user chooses a food category, such as burgers, pizza, Asian food, wraps, warm meals, or drinks and snacks.
-4. The user selects a budget, such as Under $10, Under $15, or Flexible Budget.
-5. The user selects a preferred dining style, such as Quick and Casual, Sit-Down Meal, or Takeout.
-6. The user selects Find Place.
-7. The website displays a matching food option or restaurant result.
+3. The user chooses a food category.
+4. The user selects a preferred budget.
+5. The user selects a dining preference.
+6. The website will eventually use these selections to find a matching restaurant.
+7. The user will be able to view the restaurant's information and explore other options.
+
+### Current Milestone 1 Flow
+
+The initial website establishes the four main screens and their basic navigation.
+
+The complete preference-saving and restaurant recommendation process will be developed in later milestones.
 
 ## 3.4 Accessibility in Design
 
