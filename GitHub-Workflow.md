@@ -60,3 +60,43 @@ For the week of October 27, 2026:
 - Contributors: Celine and Jun
 
 Team responsibilities may rotate as the project progresses.
+
+## 8.7 Website Development Workflow
+
+The team is developing the Campus Bites website in separate milestones.
+
+### Milestone 1 — Website Foundation
+
+The initial website files have been created locally.
+
+The implementation uses the following structure:
+
+- `website/index.html`
+- `website/css/style.css`
+- `website/js/main.js`
+- `website/js/data.js`
+- `website/assets/images/`
+- `website/assets/icons/`
+
+The initial implementation establishes the main website screens and visual layout.
+
+### GitHub Submission Process
+
+The website files will be added to the existing T.H.E.-TEAM repository.
+
+The planned workflow is:
+
+1. Review the new website files.
+2. Create a separate development branch.
+3. Commit the website foundation.
+4. Push the branch to GitHub.
+5. Create a Pull Request.
+6. Request feedback from another team member.
+7. Review and address feedback.
+8. Merge the changes after approval.
+
+### Current GitHub Status
+
+The website files have been created locally. The GitHub submission and code review process has not yet been completed.
+
+The Issue, branch, Pull Request, and review information will be documented once those steps have actually taken place.
