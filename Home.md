@@ -19,7 +19,7 @@ The application will allow users to:
 
 The following sections contain our project design documentation:
 
-### [[User Stories & Acceptance](https://chatgpt.com/c/Design#user-stories--acceptance)](./Design#user-stories--acceptance)
+### [[User Stories & Acceptance](https://github.com/jayden08singh-coder/T.H.E.-TEAM/wiki/Design#2-user-stories)](./Design#user-stories--acceptance)
 Describes the intended users, their needs, user stories, and acceptance criteria.
 
 ### [[Architecture & Components](https://github.com/jayden08singh-coder/T.H.E.-TEAM/wiki/Architecture-&-Data)](./Design#architecture--components)
