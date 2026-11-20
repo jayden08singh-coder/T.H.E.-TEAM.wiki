@@ -35,6 +35,31 @@ The website will not include:
 - Restaurant reservations.
 - User accounts or saved profiles.
 
+
+### Current Implementation — Milestone 1
+
+The first development milestone focuses on creating the initial website foundation and establishing the main user flow.
+
+The website currently contains four screens:
+
+1. Welcome Page — Introduces Campus Bites and provides a Find Food button.
+2. Food Category Selection — Presents food categories such as burgers, pizza, Asian food, wraps, warm meals, and drinks and snacks.
+3. Budget Selection — Allows users to view budget options of Under $10, Under $15, and Flexible Budget.
+4. Dining Preference Selection — Presents Quick & Casual, Sit Down Meal, and Takeout options.
+
+The purpose of this milestone is to establish the website's layout, visual design, screen structure, and initial navigation.
+
+### Features Planned for Later Milestones
+
+The following features are part of the overall project plan but are not included in the initial website foundation:
+
+- Saving and carrying user preferences throughout the selection process.
+- Matching user selections with restaurant information.
+- Displaying restaurant recommendations.
+- Providing restaurant addresses, prices, and approximate walking times.
+- Allowing users to explore alternative recommendations.
+
+These features will be developed in later milestones.
 ---
 
 ## 2. User Stories
