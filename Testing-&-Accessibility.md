@@ -31,20 +31,23 @@ At least three participants are planned for usability testing.
 
 Results and feedback will be documented after testing has taken place.
 
+
 ## 9.2 Functional Testing
 
-The team will test the main application features and different possible user actions.
+The following tests are planned for the initial website implementation.
 
-| Test ID | Feature | Test | Expected Result |
-|---|---|---|---|
-| FT-01 | Welcome screen | Select Find Food | Preference selection screen opens |
-| FT-02 | Food selection | Select a food category | Selected category is highlighted |
-| FT-03 | Budget selection | Select a budget | Selected budget is highlighted |
-| FT-04 | Restaurant matching | Select Find My Meal | A matching restaurant result is displayed |
-| FT-05 | Alternative restaurant | Select Try Another Spot | A different matching restaurant is displayed when available |
-| FT-06 | Directions | Select Get Directions | A map application opens with the restaurant destination |
-| FT-07 | No-match handling | Select preferences with no matching restaurant | A helpful message and option to change preferences are displayed |
-| FT-08 | Keyboard navigation | Navigate using the keyboard | Interactive elements can be reached and operated |
+| Test ID | Feature | Test | Expected Result | Status |
+|---|---|---|---|---|
+| FT-01 | Welcome Page | Open the website | Welcome Page appears | Not tested |
+| FT-02 | Find Food | Select Find Food | Food category screen opens | Not tested |
+| FT-03 | Food Category | Navigate to food category screen | Food categories are displayed | Not tested |
+| FT-04 | Budget | Navigate to budget screen | Budget options are displayed | Not tested |
+| FT-05 | Dining Preference | Navigate to dining preference screen | Dining options are displayed | Not tested |
+| FT-06 | Navigation | Use Back and Continue buttons | User can move between screens | Not tested |
+| FT-07 | Styling | Open the website in a browser | CSS styling loads correctly | Not tested |
+| FT-08 | Layout | View the website at different screen sizes | Content remains readable and organized | Not tested |
+
+Testing will be completed before the next development stage is considered ready.
 
 ## 10. Accessibility and Inclusion
 
