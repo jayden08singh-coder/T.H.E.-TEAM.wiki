@@ -61,31 +61,25 @@ Restaurant recommendation and restaurant information screens will be developed i
 
 ## 5.3 Interaction Design
 
-The website provides immediate visual feedback when users interact with food cards, buttons, and preferences.
+### Current Milestone 1 Interactions
 
-**Searching Interaction:**
+The initial website establishes the main navigation between the four screens.
 
-- After users select their preferences and press Find My Meal, the website displays a short animation.
-- The animation uses the message "Finding your campus food match..."
-- The restaurant result is displayed after the animation.
+The intended navigation is:
 
-**Restaurant Result Interaction:**
+- Find Food opens the food category selection screen.
+- Back buttons allow users to return to the previous screen.
+- Continue buttons allow users to proceed through the selection screens.
 
-- Users can select Get Directions to open a map application.
-- Users can select Try Another Spot to view another matching restaurant.
-- Users can return to the preference screen to make different selections.
+### Future Interactions
 
-**No-Match Interaction:**
+The following interactions are planned for later milestones:
 
-- If no restaurant matches the selected preferences, the website displays a helpful message.
-- Users are prompted to try another food category or change their budget.
+- Selecting and saving food preferences.
+- Retaining selections when navigating backwards.
+- Using the selected preferences to filter restaurant information.
+- Displaying restaurant recommendations.
+- Allowing users to try another restaurant.
+- Opening external map directions.
 
-**Microcopy:**
-
-- Find Food
-- Find My Meal
-- Finding your campus food match...
-- Meal Found!
-- Try Another Spot
-- Get Directions
-- Change Preferences
+These features will be implemented as development progresses.
