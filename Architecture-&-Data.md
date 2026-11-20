@@ -43,16 +43,20 @@ This functionality is planned for Milestone 3 and is not part of the initial web
 
 ## 7.3 Information Architecture / Sitemap
 
-The main navigation structure is:
+The current website structure is:
 
-- Welcome Screen
+- Welcome Page
   - Find Food
-    - Food and Preference Selection
-      - Loading / Matching Screen
-        - Restaurant Result
-          - Get Directions
-          - Try Another Spot
-          - Change Preferences
+    - Food Category Selection
+      - Budget Selection
+        - Dining Preference Selection
+
+Future development will extend this structure to include:
+
+- Restaurant Recommendation
+- Restaurant Information
+- Try Another Recommendation
+- Get Directions
 
 ## 7.4 Content and Data Model
 
@@ -62,6 +66,14 @@ The main navigation structure is:
 | Food Category | Name, image | Identifies the user's food preference |
 | Budget | Minimum price, maximum price | Filters restaurant options based on price |
 | Dining Preference | Type | Filters restaurants based on dining style or offerings |
+
+### Current Data Status
+
+The initial website establishes the selection screens and file structure.
+
+A complete restaurant dataset has not yet been implemented. Restaurant information, including names, addresses, prices, menu items, and walking times, will be added during Milestone 3.
+
+The `data.js` file is reserved for supporting data as the project develops.
 
 ## 7.5 Technical Constraints
 
