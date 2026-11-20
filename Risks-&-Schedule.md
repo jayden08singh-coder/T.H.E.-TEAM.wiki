@@ -12,11 +12,17 @@
 
 ## 12.1 Milestones and Schedule
 
-| Milestone | Date | Deliverable |
+The project is being developed in stages to keep the implementation manageable and allow the team to review progress throughout development.
+
+| Milestone | Deliverable | Status |
 |---|---|---|
-| Design Freeze | November 2, 2026 | Figma screens and user flows |
-| MVP Build | November 10, 2026 | Core web application implementation |
-| Demo | November 17, 2026 | Working project demonstration, updated documentation, and GitHub release |
+| Design and Planning | Project proposal, user stories, Figma design, and initial documentation | Completed |
+| Milestone 1 — Website Foundation | Initial website structure, four main screens, styling, and basic navigation | Created locally; testing and GitHub submission pending |
+| Milestone 2 — Interactive Selections | Make food, budget, and dining preference selections interactive and retain user choices | Planned |
+| Milestone 3 — Restaurant Recommendations | Add restaurant information and matching functionality | Planned |
+| Milestone 4 — Final Testing and Improvements | Complete usability testing, accessibility review, responsive improvements, and final polishing | Planned |
+
+The team will update milestone progress as development continues.
 
 ## 12.2 Project Scope
 
@@ -25,3 +31,24 @@ The initial version will focus on helping York University Markham students disco
 The team will prioritize the core user experience before considering additional features.
 
 Features such as online ordering, payment processing, live table booking, and real-time restaurant availability are outside the project's scope.
+
+## 12.3 Development Progress
+
+### Completed
+
+- Initial project planning and design documentation.
+- Figma design and prototype.
+- Initial website folder and file structure.
+- Four initial website screens.
+
+### In Progress
+
+- Preparing the initial website for GitHub submission.
+- Updating project documentation to reflect the implementation.
+
+### Upcoming Work
+
+- Complete basic functional checks.
+- Begin Milestone 2.
+- Implement interactive user selections.
+- Prepare restaurant information for future recommendation functionality.
