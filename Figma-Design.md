@@ -66,3 +66,17 @@ The complete preference-saving and restaurant recommendation process will be dev
 Screenshots should be exported from Figma and added to this Wiki page or included in the final submitted design document.
 <img width="1045" height="605" alt="image" src="https://github.com/user-attachments/assets/339df699-966a-4026-a57a-cc76d5fa45e6" />
 
+## 3.6 Website Implementation Screenshots
+
+The initial website implementation follows the main structure of the Campus Bites design.
+
+The following screenshots will document the implemented screens:
+
+- Welcome Page
+- Food Category Selection
+- Budget Selection
+- Dining Preference Selection
+
+Screenshots of the actual website should be included here as development evidence.
+
+The Figma design represents the planned interface, while the website screenshots show the current implementation.
