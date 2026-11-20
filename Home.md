@@ -2,9 +2,11 @@
 
 ## Welcome
 
-Welcome to the project wiki for our Food and Restaurant Simulator, developed by Team T.H.E. Team.
+Welcome to the project wiki for Campus Bites, developed by Team T.H.E. Team.
 
-Our project is designed to help York University Markham students discover affordable food options near campus through an interactive food-finding experience. Users can select their food preferences and budget to receive a restaurant recommendation that matches their choices.
+Campus Bites is a food-finder website designed to help York University Markham students discover nearby food options based on their food preferences, budget, and preferred dining experience.
+
+The project focuses on providing a simple and accessible way for students to explore food choices near campus.
 
 ## Project Overview
 
