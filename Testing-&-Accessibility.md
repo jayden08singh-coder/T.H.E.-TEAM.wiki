@@ -49,50 +49,29 @@ The following tests are planned for the initial website implementation.
 
 Testing will be completed before the next development stage is considered ready.
 
-## 10. Accessibility and Inclusion
+### Current Accessibility Status
 
-The website will consider different user needs and devices.
+Accessibility has been considered during the design of the initial website.
 
-**Keyboard Navigation:**
+The current design aims to use clear text, recognizable options, readable layouts, and understandable button labels.
 
-- Users should be able to navigate interactive elements using a keyboard.
-- Focus indicators should be visible when moving between buttons and cards.
+However, a formal accessibility review has not yet been completed.
 
-**Text and Readability:**
-
-- Text should be easy to read.
-- Colours should provide sufficient contrast.
-- Important information should not rely on colour alone.
-
-**Labels and Instructions:**
-
-- Buttons should have clear labels.
-- Food cards should include text labels.
-- Instructions should use simple and understandable language.
-
-**Images and Alternative Text:**
-
-- Meaningful images should include alternative text.
-- Decorative images should not interfere with screen readers.
-
-**Error Recovery:**
-
-- Users should be able to return to the preference screen.
-- If no matching restaurant is available, the website should explain the situation and allow users to try again.
-
-**Device Accessibility:**
-
-- The website should be usable on phones, tablets, and laptops.
-- Interactive elements should be easy to select using touch or a mouse.
+Keyboard navigation, colour contrast, alternative text, and responsive layouts will be reviewed during future testing.
 
 ## 10.1 Testing Results
 
-Complete this section after usability testing has taken place.
+### Current Status
 
-**Number of participants:** To be completed.
+Formal functional and usability testing has not yet been conducted for the initial website implementation.
 
-**Main feedback:** To be completed.
+| Testing Information | Current Status |
+|---|---|
+| Number of participants | Not yet conducted |
+| Functional testing | Not yet conducted |
+| Usability testing | Not yet conducted |
+| Main feedback | Not yet available |
+| Issues identified | Not yet available |
+| Changes made based on feedback | Not yet available |
 
-**Issues identified:** To be completed.
-
-**Changes made based on feedback:** To be completed.
+Testing will be completed in a later development stage. This section will be updated with actual results, participant feedback, identified issues, and improvements after testing takes place.
