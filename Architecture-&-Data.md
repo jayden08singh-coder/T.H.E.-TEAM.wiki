@@ -2,40 +2,44 @@
 
 ## 7.1 System Overview
 
-The application will run entirely inside the user's web browser. It will not require downloads, user accounts, or complex backend servers.
+Campus Bites is being developed as a browser-based website using standard front-end technologies.
 
-Restaurant names, photos, prices, menu items, and walking times will be stored in a lightweight local dataset. When a student selects food preferences, the website will use those preferences to filter the available restaurant options and display a matching result.
+The initial implementation uses:
 
-When a student selects Get Directions, the website will open a map application with directions from York University Markham Campus.
+- HTML to structure the website.
+- CSS to control the appearance, layout, and styling.
+- JavaScript to provide website functionality and navigation.
+
+The website does not currently require a backend server, database, user accounts, or online ordering system.
+
+The first milestone establishes the website structure and main screens. Restaurant data and recommendation functionality will be introduced in later milestones.
 
 ## 7.2 Main Application Components
 
-**User Interface:**
+### User Interface
 
-- Displays the Welcome, Preference Selection, Loading, and Restaurant Result screens.
-- Provides buttons, food cards, and selection options.
+The user interface contains four initial screens:
 
-**Preference Selection:**
+- Welcome Page
+- Food Category Selection
+- Budget Selection
+- Dining Preference Selection
 
-- Allows users to choose a food category.
-- Allows users to select a budget.
-- Allows users to select a preferred dining style.
+### Styling
 
-**Restaurant Matching Logic:**
+CSS controls the visual appearance of the website, including colours, spacing, cards, buttons, and page layouts.
 
-- Compares the user's selected preferences with the restaurant dataset.
-- Filters restaurants based on food category, budget, and dining preferences.
-- Displays a matching restaurant when one is available.
+### JavaScript Functionality
 
-**Restaurant Data:**
+JavaScript is used to support the website's initial navigation and interactions.
 
-- Stores restaurant names, addresses, images, menu items, approximate prices, and walking times.
-- Provides the information used to display restaurant recommendations.
+Further selection and recommendation functionality will be added in later milestones.
 
-**Navigation:**
+### Future Restaurant Matching Component
 
-- Opens external map applications when users select Get Directions.
-- Allows users to return to the preference screen or view another restaurant.
+A future component will compare the user's selected food category, budget, and dining preference with the available restaurant information.
+
+This functionality is planned for Milestone 3 and is not part of the initial website foundation.
 
 ## 7.3 Information Architecture / Sitemap
 
