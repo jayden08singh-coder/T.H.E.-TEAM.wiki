@@ -2,27 +2,34 @@
 
 ## 9.1 Usability Testing Plan
 
-The team will conduct usability checks with at least three participants.
+Usability testing will be conducted during the later development stages.
 
-**Testing Tasks:**
+The purpose of testing is to determine whether students can understand the website, navigate through the screens, and use the food-finding process without confusion.
 
-1. Open the website and begin the food discovery experience.
-2. Select a food category.
-3. Choose a budget and dining preference.
-4. Find a restaurant recommendation.
-5. Locate the restaurant's address and walking time.
-6. Use the Get Directions option.
-7. Try finding another restaurant.
+### Planned Testing Tasks
 
-**Success Criteria:**
+1. Open the Campus Bites website.
+2. Locate and select the Find Food button.
+3. Navigate to the food category screen.
+4. Continue to the budget selection screen.
+5. Continue to the dining preference screen.
+6. Return to a previous screen using the Back button.
+7. Complete the selection process.
 
-- Participants can understand how to begin using the website.
-- Participants can select their food preferences without assistance.
-- Participants can successfully reach a restaurant result.
-- Participants can locate the restaurant's address and walking time.
-- Participants can use the navigation options successfully.
+Restaurant recommendation and directions testing will be added after those features are implemented.
 
-The team will record feedback and identify any confusing or difficult parts of the experience.
+### Planned Success Criteria
+
+- Users can identify the purpose of the website.
+- Users can locate the Find Food button.
+- Users can understand the food category options.
+- Users can understand the available budget options.
+- Users can understand the dining preference options.
+- Users can navigate between the screens without confusion.
+
+At least three participants are planned for usability testing.
+
+Results and feedback will be documented after testing has taken place.
 
 ## 9.2 Functional Testing
 
