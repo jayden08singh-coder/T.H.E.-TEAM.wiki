@@ -2,33 +2,36 @@
 
 ## 5.1 Layouts per Screen
 
-The website uses a clean, centred layout designed to work on phones, tablets, and laptops.
+The initial Campus Bites website contains four main screens.
 
-**Welcome Screen:**
+### Welcome Page
 
-- Introduces the food discovery experience.
-- Displays a student character or food-related illustration.
+- Introduces the Campus Bites food-finder experience.
+- Displays the project name and a short introduction.
 - Includes a prominent Find Food button.
+- Uses a welcoming food-related visual.
 
-**Craving and Preference Selection Screen:**
+### Food Category Selection
 
-- Displays illustrated food category cards, such as pizza, burgers, and noodles.
-- Allows users to select a budget.
-- Provides dining preference options.
-- Includes a Find My Meal button.
+- Displays the question "What are you craving?"
+- Presents food categories such as burgers, pizza, Asian food, wraps, warm meals, and drinks and snacks.
+- Uses individual cards or options to make food categories easy to recognize.
 
-**Loading Screen:**
+### Budget Selection
 
-- Displays a short animation while the website searches for a matching food option.
-- Uses a message such as "Finding your campus food match..."
-- Transitions to the restaurant result.
+- Displays the question "What's your budget?"
+- Presents Under $10, Under $15, and Flexible Budget options.
+- Uses clear selection options to help users identify their preferred spending range.
 
-**Restaurant Result Screen:**
+### Dining Preference Selection
 
-- Displays a restaurant photo and name.
-- Shows a recommended menu item and approximate price.
-- Provides the restaurant address and walking time.
-- Includes Get Directions and Try Another Spot buttons.
+- Displays the question "How would you like to eat?"
+- Presents Quick & Casual, Sit Down Meal, and Takeout options.
+- Provides a simple way for users to identify their preferred dining experience.
+
+### Future Screens
+
+Restaurant recommendation and restaurant information screens will be developed in later milestones.
 
 ## 5.2 Style Guide
 
