@@ -22,7 +22,7 @@ The following sections contain our project design documentation:
 ### [[User Stories & Acceptance](https://chatgpt.com/c/Design#user-stories--acceptance)](./Design#user-stories--acceptance)
 Describes the intended users, their needs, user stories, and acceptance criteria.
 
-### [[Architecture & Components](https://chatgpt.com/c/Design#architecture--components)](./Design#architecture--components)
+### [[Architecture & Components](https://github.com/jayden08singh-coder/T.H.E.-TEAM/wiki/Architecture-&-Data)](./Design#architecture--components)
 Explains the planned structure of the application and the responsibilities of its main components.
 
 ### [[Data & Content](https://chatgpt.com/c/Design#data--content)](./Design#data--content)
