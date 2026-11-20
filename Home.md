@@ -28,7 +28,7 @@ Explains the planned structure of the application and the responsibilities of it
 ### [[Data & Content](https://chatgpt.com/c/Design#data--content)](./Design#data--content)
 Outlines the restaurant information, food categories, and other content that will be included in the application.
 
-### [[Risks & Constraints](https://chatgpt.com/c/Design#risks--constraints)](./Design#risks--constraints)
+### [[Risks & Constraints](https://github.com/jayden08singh-coder/T.H.E.-TEAM/wiki/Risks-&-Schedule)](./Design#risks--constraints)
 Identifies potential project challenges, limitations, and strategies for addressing them.
 
 ## UI/UX Design
