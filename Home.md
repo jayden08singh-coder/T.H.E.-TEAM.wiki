@@ -1,62 +1,33 @@
-# Food and Restaurant Simulator Project Wiki
+# Campus Bites — Final Project Documentation
 
-## Welcome
+Welcome to the final project documentation for Campus Bites, a food-discovery website developed by T.H.E. Team for CSSD1161 at York University Markham Campus.
 
-Welcome to the project wiki for Campus Bites, developed by Team T.H.E. Team.
+This Wiki contains the written documentation of the project's planning, design, development, restaurant research, testing, teamwork, and final results.
 
-Campus Bites is a food-finder website designed to help York University Markham students discover nearby food options based on their food preferences, budget, and preferred dining experience.
+## Documentation Pages
 
-The project focuses on providing a simple and accessible way for students to explore food choices near campus.
+1. [[Project Introduction](https://github.com/jayden08singh-coder/T.H.E.-TEAM/wiki/Home/Project-Introduction)](Project-Introduction)
+2. [[Design and User Experience](https://github.com/jayden08singh-coder/T.H.E.-TEAM/wiki/Home/Design-and-User-Experience)](Design-and-User-Experience)
+3. [[Technical Implementation](https://github.com/jayden08singh-coder/T.H.E.-TEAM/wiki/Home/Technical-Implementation)](Technical-Implementation)
+4. [[Restaurant Research](https://github.com/jayden08singh-coder/T.H.E.-TEAM/wiki/Home/Restaurant-Research)](Restaurant-Research)
+5. [[Project Management and Teamwork](https://github.com/jayden08singh-coder/T.H.E.-TEAM/wiki/Home/Project-Management-and-Teamwork)](Project-Management-and-Teamwork)
+6. [[Testing and Results](https://github.com/jayden08singh-coder/T.H.E.-TEAM/wiki/Home/Testing-and-Results)](Testing-and-Results)
+7. [[Reflection and Conclusion](https://github.com/jayden08singh-coder/T.H.E.-TEAM/wiki/Home/Reflection-and-Conclusion)](Reflection-and-Conclusion)
+8. [[References and Appendices](https://github.com/jayden08singh-coder/T.H.E.-TEAM/wiki/Home/References-and-Appendices)](References-and-Appendices)
 
-## Project Overview
+## Project Resources
 
-The application will allow users to:
-- Explore different food categories.
-- Select a preferred budget.
-- Choose their dining style.
-- Receive a restaurant recommendation based on their preferences.
-- View restaurant information, including food options, prices, and location.
+- [[GitHub Repository](https://github.com/jayden08singh-coder/T.H.E.-TEAM)](https://github.com/jayden08singh-coder/T.H.E.-TEAM)
+- [[Campus Bites Website](https://melodious-gelato-b794a1.netlify.app/)](https://melodious-gelato-b794a1.netlify.app/)
+- [[Figma Design](https://www.figma.com/design/2AJR5XYs7nTrWYUdvoTBom/T.H.E.-Team)](https://www.figma.com/design/2AJR5XYs7nTrWYUdvoTBom/T.H.E.-Team)
 
-## Design Documentation
+## Team Members
 
-The following sections contain our project design documentation:
+- Jayden
+- Artemis
+- Celine
+- Jun
 
-### [[User Stories & Acceptance](https://github.com/jayden08singh-coder/T.H.E.-TEAM/wiki/Design#2-user-stories)](./Design#user-stories--acceptance)
-Describes the intended users, their needs, user stories, and acceptance criteria.
+**Course:** CSSD1161 — Communication & Teamwork in Software Development
 
-### [[Architecture & Components](https://github.com/jayden08singh-coder/T.H.E.-TEAM/wiki/Architecture-&-Data)](./Design#architecture--components)
-Explains the planned structure of the application and the responsibilities of its main components.
-
-### [[Data & Content](https://github.com/jayden08singh-coder/T.H.E.-TEAM/wiki/Architecture-&-Data#74-content-and-data-model)](./Design#data--content)
-Outlines the restaurant information, food categories, and other content that will be included in the application.
-
-### [[Risks & Constraints](https://github.com/jayden08singh-coder/T.H.E.-TEAM/wiki/Risks-&-Schedule)](./Design#risks--constraints)
-Identifies potential project challenges, limitations, and strategies for addressing them.
-
-## UI/UX Design
-
-Our user interface and user experience designs will be created using Figma.
-
-**Figma Design:** (https://www.figma.com/proto/2AJR5XYs7nTrWYUdvoTBom/T.H.E.-Team?node-id=0-1&p=f&t=rZUtGiXFCRkhL8M1-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=15%3A115&fuid=1684253188994025227)
-
-The Figma prototype will demonstrate the main user flow, from selecting food preferences to receiving a restaurant recommendation.
-
-## Team Collaboration
-
-Team members will collaboratively develop and maintain this project documentation using GitHub. Updates to the wiki will be tracked through GitHub's revision history.
-
-## Project Documentation
-
-- [Project Design](./Design)
-- [Figma Design](./Figma-Design)
-- [UI & Interaction Design](./UI-&-Interaction-Design)
-- [Architecture & Data](./Architecture-&-Data)
-- [Testing & Accessibility](./Testing-&-Accessibility)
-- [Risks & Schedule](./Risks-&-Schedule)
-- [GitHub Workflow](./GitHub-Workflow)
-
-## Figma Prototype
-
-[View the T.H.E. Team Figma Design](https://www.figma.com/design/2AJR5XYs7nTrWYUdvoTBom/T.H.E.-Team?node-id=15-25)
-
-[View the Interactive Prototype](https://www.figma.com/proto/2AJR5XYs7nTrWYUdvoTBom/T.H.E.-Team?node-id=0-1&p=f)
+**Project:** Campus Bites — Food Discovery Website
