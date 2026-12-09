@@ -20,21 +20,21 @@ https://www.figma.com/design/2AJR5XYs7nTrWYUdvoTBom/T.H.E.-Team
 
 The restaurant websites and menu links used for the project are listed on the [[Restaurant Research](https://github.com/jayden08singh-coder/T.H.E.-TEAM/wiki/Restaurant-Research)](Restaurant-Research) page.
 
-For each restaurant source, the project references should include:
-
-- Restaurant name.
-- Official website or menu URL.
-- Date accessed.
 
 ### 19.3 Image and Design Sources
 
-External images, icons, illustrations, and other visual assets used in the final website should be listed with their sources.
+https://demetres.com/locations/downtown-markham 
+https://images.squarespace-cdn.com/content/v1/60f74744e62f76008fec79db/16792f9b-d3e1-4c21-b233-fb0f124e5d2d/Dumblesmore+Belgian+Waffle.jpg 
+https://www.yorku.ca/markham/wp-content/uploads/sites/573/2025/08/Facility-1.jpg 
+https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaQahvrD6lADJ3UbiKQu4AHhFVT5OG7qDWXLYJA4N0Ub206XvESPKi-rQc&s=10 
+https://downtownmarkham.ca/wp-content/uploads/2023/08/1.chatime-225x300.webp 
+https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRH3gWbBv0Dlc9u_3-9j6oxgrtQcFr0zUhqTFWJ7ZYZv0X4OHlLNZum5V5m&s=10 
+https://cdn.prod.website-files.com/644f70d065fb6d04a0cb2249/687943550cb6afb9c9bf2e5d_9.%20Tomato%20Spicy%20Szechuan%20Dry%20M.jpg 
+https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1b/23/76/28/amalfi-coast-inspired.jpg?w=900&h=500&s=1 
+[https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQG_r-wlJ3KnyoHIDWRsFbo7ZKV-](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQG_r-wlJ3KnyoHIDWRsFbo7ZKV-Pz3pioRpbxzYWvLGUuYYLZiIpxFTrA&s=10)
+[Pz3pioRpbxzYWvLGUuYYLZiIpxFTrA&s=10](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQG_r-wlJ3KnyoHIDWRsFbo7ZKV-Pz3pioRpbxzYWvLGUuYYLZiIpxFTrA&s=10) 
+https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJBaeAAJ7MnP2WKNtU2gT95AKXv_6cOT_Xv3ghC9azLnpfO570KQN1bPI&s=10
 
-Include attribution where required by the source's licensing terms.
-
-### 19.4 Course Materials
-
-Relevant CSSD1161 assignment instructions, lecture materials, and project guidelines used during the project should be included as references where applicable.
 
 ## 20. Appendices
 
